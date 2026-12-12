@@ -1,0 +1,5 @@
+gradio>=5.0.0
+docling>=2.0.0
+pillow>=10.0.0
+requests>=2.31.0
+

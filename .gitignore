@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local outputs & OS files
+converted_output.md
+.DS_Store
+Thumbs.db
+
