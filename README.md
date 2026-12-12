@@ -1,5 +1,9 @@
 # Local Image-to-Markdown Converter
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-green.svg)](https://www.python.org/)
+[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Local-black.svg)](#why-use-this)
+
 A privacy-first, 100% local tool that converts screenshots, scanned documents, tables, and formulas into clean Markdown—without uploading your files to third-party cloud services.
 
 ## Why Use This?
@@ -13,7 +17,7 @@ A privacy-first, 100% local tool that converts screenshots, scanned documents, t
 
 ### 1. Clone and Install
 ```bash
-git clone [https://github.com/](https://github.com/)<YOUR_USERNAME>/local-img2md.git
+git clone [https://github.com/megaknight777/local-img2md.git](https://github.com/megaknight777/local-img2md.git)
 cd local-img2md
 
 python -m venv .venv
@@ -40,5 +44,5 @@ python app.py
 ```
 
 ## License
-MIT
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for more information.
 
